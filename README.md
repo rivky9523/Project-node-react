@@ -172,6 +172,6 @@ Backend: http://localhost:5000
 
 ## 👩‍💻 Author
 
-Yehudit Pollock
+Rivky Peretz
 [GitHub](https://github.com/rivky9523)
 [Email](mailto:r0548551732@gmail.com)
