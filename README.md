@@ -8,7 +8,7 @@
 ![JWT](https://img.shields.io/badge/Auth-JWT-orange)
 
 A full-stack eCommerce platform demonstrating secure authentication,
-role-based authorization, scalable state management, and clean REST API architecture.
+role-based authorization, scalable state management , and clean REST API architecture.
 
 ---
 
