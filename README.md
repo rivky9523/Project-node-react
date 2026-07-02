@@ -37,7 +37,7 @@ Example endpoints:
 
 ---
 
-## 🏗 Architecture
+##  Architecture
 
 Client → React SPA\
 Server → REST API (Express)\
@@ -47,7 +47,7 @@ State Management → Redux Toolkit + RTK Query
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 ### Frontend
 
@@ -68,7 +68,7 @@ State Management → Redux Toolkit + RTK Query
 
 ---
 
-## ⚙️ Local Installation
+##  Local Installation
 
 ### 1️⃣ Clone
 
@@ -144,23 +144,23 @@ Backend: http://localhost:5000
 
 ---
 
-## 📸 Screenshots
+##  Screenshots
 
-### 🏠 Home – Hero Section
+###  Home – Hero Section
 ![Hero](screenshots/home-hero.png)
 
-### 🛍 Product Listing – Grid View
+###  Product Listing – Grid View
 ![Product Grid](screenshots/product-grid.png)
 
-### 🛠 Admin – Product Management
+###  Admin – Product Management
 ![Admin Dashboard](screenshots/admin-dashboard.png)
 
-### 🔐 Authentication – Login
+###  Authentication – Login
 ![Login](screenshots/login.png)
 
 ---
 
-## 🧠 What This Project Demonstrates
+##  What This Project Demonstrates
 
 - JWT-based authentication with role-based access control
 - Clean separation of concerns (controllers, routes, middleware)
