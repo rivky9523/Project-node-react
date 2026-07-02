@@ -1,4 +1,4 @@
-# 🛒 Full-Stack eCommerce App
+#  Full-Stack eCommerce App
 
 ![React](https://img.shields.io/badge/Frontend-React-blue)
 ![Redux](https://img.shields.io/badge/State-Redux_Toolkit-purple)
@@ -12,7 +12,7 @@ role-based authorization, scalable state management , and clean REST API archite
 
 ---
 
-## 🌐 API Overview
+##  API Overview
 
 Example endpoints:
 
@@ -23,17 +23,17 @@ Example endpoints:
 
 ---
 
-## ✨ Features
+##  Features
 
--   🔐 JWT Authentication (Login / Register)
--   👥 Role-based authorization (Admin / User)
--   🛍 Product CRUD (Admin only)
--   🛒 Shopping cart system
--   📦 Order management
--   🧠 Global state management using Redux Toolkit
--   🌐 RESTful API
--   🔒 Protected routes (Frontend & Backend)
--   🗄 MongoDB database integration
+-    JWT Authentication (Login / Register)
+-    Role-based authorization (Admin / User)
+-   Product CRUD (Admin only)
+-    Shopping cart system
+-    Order management
+-    Global state management using Redux Toolkit
+-    RESTful API
+-    Protected routes (Frontend & Backend)
+-    MongoDB database integration
 
 ---
 
@@ -111,7 +111,7 @@ Backend: http://localhost:5000
 
 ---
 
-## 🔐 Authentication Flow
+##  Authentication Flow
 
 1.  User registers / logs in\
 2.  Server returns JWT\
@@ -121,7 +121,7 @@ Backend: http://localhost:5000
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
     git-node-react/
     │
